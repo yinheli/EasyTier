@@ -93,7 +93,7 @@ impl Controller for BaseController {
 impl Default for BaseController {
     fn default() -> Self {
         Self {
-            timeout_ms: 5000,
+            timeout_ms: 10000,
             trace_id: 0,
             raw_data: Arc::new(Mutex::new(BaseControllerRawData {
                 raw_input: None,

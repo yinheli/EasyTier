@@ -2190,7 +2190,7 @@ impl PeerRouteServiceImpl {
         };
 
         let mut ctrl = BaseController::default();
-        ctrl.set_timeout_ms(3000);
+        ctrl.set_timeout_ms(10000);
         ctrl.set_raw_input(
             Self::build_sync_route_raw_req(
                 &sync_route_info_req,
